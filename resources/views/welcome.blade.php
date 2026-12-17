@@ -1,30 +1,27 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="th">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Home | MyPortfolio</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <nav class="navbar">
-    <a href="home.html" class="logo">MyPortfolio</a>
-    <ul class="nav-links">
-      <li><a href="home.html" class="active">Home</a></li>
-      <li><a href="aboutme.html">About Me</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>แนะนำตัว</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      line-height: 1.7;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>สวัสดีครับ ผม นายวรโชติ อารีสุริยกุล</h1>
+  <p>รหัสนิสิต 68160304</p>
 
-  <main>
-    <h1>Portfolio</h1>
-    <section id="home" class="home">
-  <img src="pic/profile.jpg" alt="รูปโปรไฟล์" class="profile-img">
-  <div class="home-text">
-    <h2>Welcome to My Portfolio</h2>
-    <p>Feel free to explore my work and projects.</p>
-  </div>
-</section>
-  </main>
-    </body>
+  <h2>สิ่งที่ผมทำ</h2>
+  <ul>
+    <li>งานฮาร์ดแวร์และ IoT</li>
+    <li>พัฒนาเกมบน Roblox</li>
+  </ul>
+</body>
 </html>
