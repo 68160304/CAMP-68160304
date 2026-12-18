@@ -7,7 +7,7 @@
 </head>
 <body>
     <form action="#" method="get">
-        <table>
+        <table class="form-table" >
             <thead>
                 <tr>
                     <th colspan="2">
@@ -16,7 +16,7 @@
                 </tr>
             </thead>
             <tr>
-                <td class="col">
+                <td >
                     ชื่อ
                 </td>
                 <td>
@@ -24,7 +24,7 @@
                 </td>
             </tr>
             <tr>
-                <td class="col">
+                <td >
                     สกุล
                 </td>
                 <td>
@@ -63,7 +63,7 @@
                     รูป
                 </td>
                 <td>
-                    <input type="file" name="picture" />
+                    <input type="file" name="picture" accept=".png, .jpg, .jpeg"/>
                 </td>
             </tr>
             <tr>
