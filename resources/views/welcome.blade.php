@@ -3,7 +3,7 @@
 
 <head>
     <title>Workshop#HTML-FORM</title>
-    <link rel="stylesheet" href="css/mycss.css"/>
+    <link rel="stylesheet" href="assets/mystyle.css" />
 </head>
 <body>
     <form action="#" method="get">
@@ -11,12 +11,12 @@
             <thead>
                 <tr>
                     <th colspan="2">
-                        <h1 style="color: rgb(0, 0, 0);">Workshop #HTML-FORM</h1>
+                        <h1>Workshop #HTML-FORM</h1>
                     </th>
                 </tr>
             </thead>
             <tr>
-                <td>
+                <td class="col">
                     ชื่อ
                 </td>
                 <td>
@@ -24,7 +24,7 @@
                 </td>
             </tr>
             <tr>
-                <td>
+                <td class="col">
                     สกุล
                 </td>
                 <td>
